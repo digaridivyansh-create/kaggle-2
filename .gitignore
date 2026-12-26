@@ -1,0 +1,34 @@
+﻿# Large raw datasets
+/trips.csv
+/data/raw/
+
+# Large processed datasets and deduplication databases
+/data/processed/*.csv
+/data/processed/*.sqlite
+/data/processed/*.db
+
+# Temporary and backup files
+*_before_*.csv
+*_before_*.sqlite
+*_before_*.db
+/scripts/*_before_*.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

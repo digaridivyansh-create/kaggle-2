@@ -1,0 +1,9 @@
+{
+    "audit_trips": 10000,
+    "unique_matched_trips": 10000,
+    "repeated_rows_ignored": 0,
+    "bad_gps": 372,
+    "good_gps": 9628,
+    "missing_ids": 0,
+    "output_file": "D:\\kamal singh 22-12-25\\Drive\\Documents\\kaggle sumbission2\\outputs\\analysis\\part_b_gps_audit.csv"
+}

@@ -1,0 +1,41 @@
+id,question,answer_format
+Q01,How many trips are there after removing exact duplicate rows?,number
+Q02,How many trips have a pickup in the year 2023?,number
+Q03,Which district has the highest mean fare? (district name),category
+Q04,Which district has the most trips? (district name),category
+Q05,What is the mean fare of Card trips?,number
+Q06,What is the median distance_km?,number
+Q07,"What is the standard deviation of fare (sample, ddof=1)?",number
+Q08,What is the skewness of fare (pandas .skew())?,number
+Q09,How many fare outliers are there under the 1.5 x IQR rule?,number
+Q10,What is the Pearson correlation between fare and distance_km?,number
+Q11,"What is the Spearman correlation between fare and trip duration (minutes, computed from the two timestamps)?",number
+Q12,What is the covariance of distance_km and computed trip duration (minutes)?,number
+Q13,What is the slope of the OLS regression of fare (y) on distance_km (x)?,number
+Q14,What is the intercept of the OLS regression of fare (y) on distance_km (x)?,number
+Q15,"On weekdays (Mon-Fri), which pickup hour (0-23) has the most trips? (integer)",category
+Q16,"Which weekday has the most trips? (full English name, e.g. Monday)",category
+Q17,"In 2024, which month (1-12) has the most trips? (integer)",category
+Q18,What is the mean number of trips per day on days with rain_mm greater than 10 (2022-2024 weather sheet days)?,number
+Q19,What is the mean number of trips per day on days with rain_mm equal to 0?,number
+Q20,How many trips start in a zone on a date for which the Events sheet lists an event in that same zone?,number
+Q21,What is the mean of all monthly ratings in drivers.json?,number
+Q22,Which vehicle type has the highest mean monthly rating? (as written in drivers.json),category
+Q23,How many drivers have more than 1000 trips in trips.csv?,number
+Q24,What is the median trip duration in minutes (computed from the two timestamps)?,number
+Q25,"What is the mean speed in km/h, i.e. the mean over trips of distance_km / (computed duration in hours)? (use trips with both present and duration > 0)",number
+Q26,What fraction (0 to 1) of trips with a known payment_type are Wallet?,number
+Q27,Which pickup hour (0-23) has the highest mean fare? (integer),category
+Q28,By what percent did the number of trips grow from 2023 to 2024? (e.g. 9.5 for 9.5%),number
+Q29,How many trips have bad GPS under the official definition (see description)?,number
+Q30,Which zone_id has the highest mean fare? (e.g. Z07),category
+Q31,Surge model at threshold 0.5 (predict surge if score >= 0.5): number of true negatives.,number
+Q32,Surge model at threshold 0.5: number of false positives.,number
+Q33,Surge model at threshold 0.5: number of false negatives.,number
+Q34,Surge model at threshold 0.5: number of true positives.,number
+Q35,Surge model at threshold 0.5: recall (0 to 1).,number
+Q36,Surge model at threshold 0.5: precision (0 to 1).,number
+Q37,Surge model at threshold 0.5: F1 score (0 to 1).,number
+Q38,"Surge model: which threshold in {0.01, 0.02, ..., 0.99} minimizes cost if a missed surge (false negative) costs 8 and a false alarm (false positive) costs 1? (ties: pick the smallest threshold)",number
+Q39,Surge model at threshold 0.5: which district has the highest false-negative rate? (district name),category
+Q40,Surge model: ROC AUC of score against is_surge.,number

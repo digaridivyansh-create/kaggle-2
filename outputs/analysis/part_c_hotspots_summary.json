@@ -1,0 +1,68 @@
+{
+    "total_cleaned_trips": 2952764,
+    "excluded_bad_gps": 118641,
+    "included_valid_trips": 2834123,
+    "unique_grid_cells": 1600,
+    "top_10": [
+        {
+            "rank": 1,
+            "id": "H_01",
+            "value": "1808_7315",
+            "trip_count": 76769
+        },
+        {
+            "rank": 2,
+            "id": "H_02",
+            "value": "1836_7280",
+            "trip_count": 73368
+        },
+        {
+            "rank": 3,
+            "id": "H_03",
+            "value": "1808_7301",
+            "trip_count": 49212
+        },
+        {
+            "rank": 4,
+            "id": "H_04",
+            "value": "1804_7304",
+            "trip_count": 49133
+        },
+        {
+            "rank": 5,
+            "id": "H_05",
+            "value": "1831_7303",
+            "trip_count": 48805
+        },
+        {
+            "rank": 6,
+            "id": "H_06",
+            "value": "1803_7288",
+            "trip_count": 47872
+        },
+        {
+            "rank": 7,
+            "id": "H_07",
+            "value": "1815_7316",
+            "trip_count": 42590
+        },
+        {
+            "rank": 8,
+            "id": "H_08",
+            "value": "1818_7318",
+            "trip_count": 42573
+        },
+        {
+            "rank": 9,
+            "id": "H_09",
+            "value": "1839_7294",
+            "trip_count": 42053
+        },
+        {
+            "rank": 10,
+            "id": "H_10",
+            "value": "1823_7292",
+            "trip_count": 41400
+        }
+    ]
+}
